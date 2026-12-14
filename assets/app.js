@@ -37,7 +37,7 @@
   const heroCountBtn = document.getElementById("hero-count-btn");
 
   if (heroCountBtn && media.length > 0) {
-    heroCountBtn.textContent = `Ver las ${media.length} piezas del portafolio ↓`;
+    heroCountBtn.textContent = `Ver las ${media.length} pruebas de edición ↓`;
   }
 
   // Elegir los 6 conceptos estrella ordenados por heroPriority para la playlist del Hero
@@ -193,7 +193,7 @@
       gridContainer.innerHTML = categories
         .map(
           (c, i) => `
-          <div class="work-card" style="display:flex;flex-direction:column;justify-content:space-between;padding:16px;background:radial-gradient(circle at 50% 25%, rgba(76,118,230,0.18), var(--sf) 75%);">
+          <div class="work-card" style="display:flex;flex-direction:column;justify-content:space-between;padding:16px;background:radial-gradient(circle at 50% 25%, rgba(221,173,61,0.18), var(--sf) 75%);">
             <div style="display:flex;justify-content:space-between;align-items:center;">
               <span class="work-pill">${c.shortLabel}</span>
               <span class="work-dur">0${i + 1}</span>
@@ -299,7 +299,7 @@
     modalTitle.textContent = item.title;
     modalDur.textContent = item.duration;
     modalWaCta.href = waUrl(
-      `Hola WarriorAgency! Vi en el portafolio el concepto "${item.shortLabel} — ${item.title}" y quiero cotizar algo así para mi marca.`
+      `Hola Fede! Vi en el portafolio la muestra "${item.shortLabel} — ${item.title}" y quiero cotizar ese estilo / un pack para mi marca.`
     );
 
     if (item.kind === "video") {
@@ -363,8 +363,8 @@
     const store = qStore?.value.trim() || "";
 
     const fmtText = selectedFormats.length ? selectedFormats.join(", ") : "creativos para Meta Ads";
-    let msg = `Hola WarriorAgency! Quiero cotizar *${vol}* en formato: ${fmtText}.`;
-    if (scr) msg += ` (${scr}).`;
+    let msg = `Hola Fede! Vi WarriorAgency y quiero cotizar *${vol}* (${fmtText}).`;
+    if (scr) msg += ` ${scr}.`;
     if (brand) msg += ` Marca: ${brand}.`;
     if (store) msg += ` Tienda: ${store}`;
 
